@@ -1,0 +1,17 @@
+# Foundry
+out/
+cache/
+broadcast/
+
+# Environment
+.env
+
+# Node
+node_modules/
+sdk/node_modules/
+sdk/dist/
+
+# IDE
+.vscode/
+.idea/
+*.swp
